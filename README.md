@@ -1,4 +1,4 @@
-# portfolio
+# Portfolio
 Professional portfolio of Ria Orolfo Vergara — Business Intelligence, Data Engineering, Microsoft Fabric, and Azure Integration.
 # Ria Orolfo Vergara
 
